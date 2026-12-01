@@ -224,3 +224,4 @@ __marimo__/
 
 # Advent of Code exclusions
 inputs/
+*.bin
